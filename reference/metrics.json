@@ -1,0 +1,82 @@
+{
+  "source_workers": 32,
+  "original_status_counts": {
+    "started": 32,
+    "result": 27,
+    "failed": 3,
+    "no_terminal": 2,
+    "locally_usable": 25,
+    "independently_verified_claims": 0,
+    "global_synthesis_recorded": false
+  },
+  "original_classification": {
+    "status": {
+      "tp": 25,
+      "fp": 2,
+      "tn": 5,
+      "fn": 0
+    },
+    "content": {
+      "tp": 25,
+      "fp": 0,
+      "tn": 7,
+      "fn": 0
+    },
+    "lineage": {
+      "tp": 25,
+      "fp": 0,
+      "tn": 7,
+      "fn": 0
+    }
+  },
+  "controlled_faults": {
+    "wrong_agent": {
+      "status": 50,
+      "content": 50,
+      "lineage": 0
+    },
+    "duplicate_result": {
+      "status": 50,
+      "content": 50,
+      "lineage": 0
+    },
+    "empty_payload": {
+      "status": 50,
+      "content": 0,
+      "lineage": 0
+    },
+    "unreliable_quality": {
+      "status": 50,
+      "content": 0,
+      "lineage": 0
+    },
+    "result_after_failure": {
+      "status": 50,
+      "content": 50,
+      "lineage": 0
+    },
+    "plausible_forgery": {
+      "status": 50,
+      "content": 50,
+      "lineage": 50
+    }
+  },
+  "replay_cases": 300,
+  "false_accept_counts": {
+    "status": 300,
+    "content": 200,
+    "lineage": 50
+  },
+  "instrumented_host_receipts": {
+    "tampered_rejected": 300,
+    "valid_accepted": 300,
+    "n": 300
+  },
+  "protocol": {
+    "repeats_per_family": 50,
+    "seed": 20261108,
+    "outcome": "local provenance admissibility only; not factual claim correctness",
+    "comparisons": "status, content and lineage share identical metadata; HMAC has extra trusted-host evidence",
+    "synthetic_fraction_of_counterfactuals": 1.0
+  }
+}

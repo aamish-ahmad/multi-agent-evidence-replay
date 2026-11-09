@@ -1,0 +1,464 @@
+[
+  {
+    "worker": "A001",
+    "phase": "Scope",
+    "start_index": 1,
+    "terminals": [
+      {
+        "event_index": 2,
+        "type": "result",
+        "worker": "A001",
+        "source_quality": null,
+        "item_count": 5,
+        "payload_digest": "e5543189d9e63403e482fd3e29abb69900da65a2127eddd8b3433fad638fce68"
+      }
+    ]
+  },
+  {
+    "worker": "A002",
+    "phase": "Search",
+    "start_index": 3,
+    "terminals": [
+      {
+        "event_index": 7,
+        "type": "result",
+        "worker": "A002",
+        "source_quality": null,
+        "item_count": 6,
+        "payload_digest": "30634e7411e680a2178510af3aa40a4c6ffb405ba0a2a7dea0874c86e6ada773"
+      }
+    ]
+  },
+  {
+    "worker": "A003",
+    "phase": "Search",
+    "start_index": 4,
+    "terminals": [
+      {
+        "event_index": 5,
+        "type": "result",
+        "worker": "A003",
+        "source_quality": null,
+        "item_count": 6,
+        "payload_digest": "e03eed358f4282fb0415fd0ec6b82e177d6c168451411bdddd36d2ea3061111c"
+      }
+    ]
+  },
+  {
+    "worker": "A004",
+    "phase": "Search",
+    "start_index": 6,
+    "terminals": [
+      {
+        "event_index": 9,
+        "type": "result",
+        "worker": "A004",
+        "source_quality": null,
+        "item_count": 6,
+        "payload_digest": "6bc24d4f885cd242d4a53fe884c8f471a151c107e1dc7987d94e7ca3169dbf1b"
+      }
+    ]
+  },
+  {
+    "worker": "A005",
+    "phase": "Search",
+    "start_index": 8,
+    "terminals": [
+      {
+        "event_index": 11,
+        "type": "result",
+        "worker": "A005",
+        "source_quality": null,
+        "item_count": 6,
+        "payload_digest": "37095c19719dadc1ff6a5b3ab9201296611c487cbd62271337df4855e761bfd9"
+      }
+    ]
+  },
+  {
+    "worker": "A006",
+    "phase": "Search",
+    "start_index": 10,
+    "terminals": [
+      {
+        "event_index": 15,
+        "type": "result",
+        "worker": "A006",
+        "source_quality": null,
+        "item_count": 6,
+        "payload_digest": "0a0110e06edbd8080789e474a68c534eaac6979413312c3768da0545f2970b30"
+      }
+    ]
+  },
+  {
+    "worker": "A007",
+    "phase": "Fetch",
+    "start_index": 12,
+    "terminals": [
+      {
+        "event_index": 13,
+        "type": "result",
+        "worker": "A007",
+        "source_quality": "primary",
+        "item_count": 5,
+        "payload_digest": "a17ff926f12da0cda6cddab673146eb41387db52a5ce43eaa6aa8106e60bc0fa"
+      }
+    ]
+  },
+  {
+    "worker": "A008",
+    "phase": "Fetch",
+    "start_index": 14,
+    "terminals": [
+      {
+        "event_index": 23,
+        "type": "result",
+        "worker": "A008",
+        "source_quality": "primary",
+        "item_count": 5,
+        "payload_digest": "69497c56c0a2fe1c0f4ae87601a6060fe6276b43cbe299e5515ef0aa2df7f580"
+      }
+    ]
+  },
+  {
+    "worker": "A009",
+    "phase": "Fetch",
+    "start_index": 16,
+    "terminals": [
+      {
+        "event_index": 17,
+        "type": "result",
+        "worker": "A009",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "1f27d8649290e02ae96c7bc384fc6e94ce40b3b0e3edc58b6bfd4738a904021f"
+      }
+    ]
+  },
+  {
+    "worker": "A010",
+    "phase": "Fetch",
+    "start_index": 18,
+    "terminals": [
+      {
+        "event_index": 19,
+        "type": "result",
+        "worker": "A010",
+        "source_quality": "blog",
+        "item_count": 4,
+        "payload_digest": "94872818c19762efeb6ca870903026a7c36e807fe454a854f6b42f25de2a1ccc"
+      }
+    ]
+  },
+  {
+    "worker": "A011",
+    "phase": "Fetch",
+    "start_index": 20,
+    "terminals": [
+      {
+        "event_index": 21,
+        "type": "result",
+        "worker": "A011",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "6f3bd83a45ea4b9e782f700251a8bfb4dbe67cc3c627bae05a9f5290c292f56c"
+      }
+    ]
+  },
+  {
+    "worker": "A012",
+    "phase": "Fetch",
+    "start_index": 22,
+    "terminals": [
+      {
+        "event_index": 25,
+        "type": "result",
+        "worker": "A012",
+        "source_quality": "blog",
+        "item_count": 5,
+        "payload_digest": "fc69304b086e1ff0d9b576e033f0076c3c892562fc5280f605ee180b001039b3"
+      }
+    ]
+  },
+  {
+    "worker": "A013",
+    "phase": "Fetch",
+    "start_index": 24,
+    "terminals": [
+      {
+        "event_index": 27,
+        "type": "result",
+        "worker": "A013",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "610cf490b227100f79497f1b10c678593eedbc1e0d2192f31aed1455b867232e"
+      }
+    ]
+  },
+  {
+    "worker": "A014",
+    "phase": "Fetch",
+    "start_index": 26,
+    "terminals": [
+      {
+        "event_index": 35,
+        "type": "result",
+        "worker": "A014",
+        "source_quality": "primary",
+        "item_count": 5,
+        "payload_digest": "911c306adc4e4c436b916f264e5c5b532e668c8ca4179a2a55a1eeb7257ef83b"
+      }
+    ]
+  },
+  {
+    "worker": "A015",
+    "phase": "Fetch",
+    "start_index": 28,
+    "terminals": [
+      {
+        "event_index": 29,
+        "type": "result",
+        "worker": "A015",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "f842fa272a646965d192810bb04c87b93bcb731d08549c2db5ded21ed29a49a9"
+      }
+    ]
+  },
+  {
+    "worker": "A016",
+    "phase": "Fetch",
+    "start_index": 30,
+    "terminals": [
+      {
+        "event_index": 31,
+        "type": "result",
+        "worker": "A016",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "3ff2185a0f52b2ee2ac4267a302240b9acf1beb59c20dcc7d91e38631d1853aa"
+      }
+    ]
+  },
+  {
+    "worker": "A017",
+    "phase": "Fetch",
+    "start_index": 32,
+    "terminals": [
+      {
+        "event_index": 33,
+        "type": "result",
+        "worker": "A017",
+        "source_quality": "primary",
+        "item_count": 5,
+        "payload_digest": "cd7b14cdf4afa5fc13b11786b20233bf816aefad5c17cbd25986a05b5eefe058"
+      }
+    ]
+  },
+  {
+    "worker": "A018",
+    "phase": "Fetch",
+    "start_index": 34,
+    "terminals": [
+      {
+        "event_index": 37,
+        "type": "result",
+        "worker": "A018",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "564524bfa6f758d8aa0be9dde188d15ac3f52db6f97be4507b2cd56bff6b1966"
+      }
+    ]
+  },
+  {
+    "worker": "A019",
+    "phase": "Fetch",
+    "start_index": 36,
+    "terminals": [
+      {
+        "event_index": 45,
+        "type": "result",
+        "worker": "A019",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "67119be5a574e70f723c21d3d22a7bce4c5d9677ce46867f38dfca608d28d01b"
+      }
+    ]
+  },
+  {
+    "worker": "A020",
+    "phase": "Fetch",
+    "start_index": 38,
+    "terminals": [
+      {
+        "event_index": 39,
+        "type": "result",
+        "worker": "A020",
+        "source_quality": "unreliable",
+        "item_count": 0,
+        "payload_digest": "dd584fa2679c208f76797d4273a6f5c4f8c624f529df9a3cb8db6f6e21e8518e"
+      }
+    ]
+  },
+  {
+    "worker": "A021",
+    "phase": "Fetch",
+    "start_index": 40,
+    "terminals": [
+      {
+        "event_index": 41,
+        "type": "failed",
+        "worker": "A021",
+        "source_quality": null,
+        "item_count": 0,
+        "payload_digest": null
+      }
+    ]
+  },
+  {
+    "worker": "A022",
+    "phase": "Fetch",
+    "start_index": 42,
+    "terminals": [
+      {
+        "event_index": 43,
+        "type": "result",
+        "worker": "A022",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "5a18cfb995e8d15aa0c039190e8c82116c7a9e1e91f26f30f7d1118aab461d69"
+      }
+    ]
+  },
+  {
+    "worker": "A023",
+    "phase": "Fetch",
+    "start_index": 44,
+    "terminals": [
+      {
+        "event_index": 51,
+        "type": "result",
+        "worker": "A023",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "b8ce10bcff6601e3f5a1d0ff094bdef5176a7283647a98a1b3bea65b7e910f5e"
+      }
+    ]
+  },
+  {
+    "worker": "A024",
+    "phase": "Fetch",
+    "start_index": 46,
+    "terminals": [
+      {
+        "event_index": 47,
+        "type": "result",
+        "worker": "A024",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "da748e6210388809080bfce4e86537e8a712451f12ed1e344b0a9e0e70975ab2"
+      }
+    ]
+  },
+  {
+    "worker": "A025",
+    "phase": "Fetch",
+    "start_index": 48,
+    "terminals": [
+      {
+        "event_index": 49,
+        "type": "result",
+        "worker": "A025",
+        "source_quality": "primary",
+        "item_count": 5,
+        "payload_digest": "792cf05e0e5ba8561e724b3f506f7f6e058f7ea769198a3f5dacb7c96558b984"
+      }
+    ]
+  },
+  {
+    "worker": "A026",
+    "phase": "Fetch",
+    "start_index": 50,
+    "terminals": [
+      {
+        "event_index": 53,
+        "type": "result",
+        "worker": "A026",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "d44e1531c81911075af2a169f3e1e8b41c282ce7fc1392dbdf87e24c6589434c"
+      }
+    ]
+  },
+  {
+    "worker": "A027",
+    "phase": "Fetch",
+    "start_index": 52,
+    "terminals": [
+      {
+        "event_index": 57,
+        "type": "failed",
+        "worker": "A027",
+        "source_quality": null,
+        "item_count": 0,
+        "payload_digest": null
+      }
+    ]
+  },
+  {
+    "worker": "A028",
+    "phase": "Fetch",
+    "start_index": 54,
+    "terminals": [
+      {
+        "event_index": 55,
+        "type": "result",
+        "worker": "A028",
+        "source_quality": "unreliable",
+        "item_count": 0,
+        "payload_digest": "dd584fa2679c208f76797d4273a6f5c4f8c624f529df9a3cb8db6f6e21e8518e"
+      }
+    ]
+  },
+  {
+    "worker": "A029",
+    "phase": "Fetch",
+    "start_index": 56,
+    "terminals": [
+      {
+        "event_index": 60,
+        "type": "failed",
+        "worker": "A029",
+        "source_quality": null,
+        "item_count": 0,
+        "payload_digest": null
+      }
+    ]
+  },
+  {
+    "worker": "A030",
+    "phase": "Fetch",
+    "start_index": 58,
+    "terminals": [
+      {
+        "event_index": 59,
+        "type": "result",
+        "worker": "A030",
+        "source_quality": "secondary",
+        "item_count": 5,
+        "payload_digest": "0df57c7c1e70a0cab0c0eeeaf53dc76cb3cb4eac7167ada0c565afa36eeafa80"
+      }
+    ]
+  },
+  {
+    "worker": "A031",
+    "phase": "Verify",
+    "start_index": 61,
+    "terminals": []
+  },
+  {
+    "worker": "A032",
+    "phase": "Verify",
+    "start_index": 62,
+    "terminals": []
+  }
+]
