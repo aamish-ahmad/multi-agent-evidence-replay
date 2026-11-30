@@ -1,2 +1,4 @@
 __pycache__/
 replay_output/
+reports/
+*.source_sha256.txt

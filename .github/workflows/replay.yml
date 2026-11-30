@@ -1,0 +1,27 @@
+name: Reproduce evidence
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.9', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - name: Compare both reports with the published references
+        run: |
+          python src/run.py --out "$RUNNER_TEMP/replay"
+          python src/run.py --audit --out "$RUNNER_TEMP/replay"
+          diff -u reference/metrics.json "$RUNNER_TEMP/replay/metrics.json"
+          diff -u reference/audit.json "$RUNNER_TEMP/replay/audit.json"

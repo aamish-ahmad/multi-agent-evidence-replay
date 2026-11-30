@@ -1,0 +1,77 @@
+{
+  "eligible_fetch_records": 19,
+  "distinct_source_intervention_pairs": 152,
+  "paired_cases": {
+    "unchanged": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 19,
+        "lineage": 19
+      }
+    },
+    "wrong_agent": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 19,
+        "lineage": 0
+      }
+    },
+    "duplicate_result": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 19,
+        "lineage": 0
+      }
+    },
+    "empty_payload": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 0,
+        "lineage": 0
+      }
+    },
+    "unreliable_quality": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 0,
+        "lineage": 0
+      }
+    },
+    "result_after_failure": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 19,
+        "lineage": 0
+      }
+    },
+    "plausible_forgery": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 19,
+        "lineage": 19
+      }
+    },
+    "terminal_at_start": {
+      "cases": 19,
+      "accepted": {
+        "status": 19,
+        "content": 19,
+        "lineage": 0
+      }
+    }
+  },
+  "digest_substitutions_with_unchanged_rule_decisions": 19,
+  "receipt_controls": {
+    "unchanged_accepted": 19,
+    "modified_rejected": 133,
+    "signed_but_structurally_rejected": 19
+  },
+  "ledger_sha256": "ca691767919562bb3320498a066e23ff134b883805b7d76daae179b281ba67aa"
+}
