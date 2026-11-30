@@ -2,7 +2,17 @@
 
 [![Reproduce evidence](https://github.com/aamish-ahmad/multi-agent-evidence-replay/actions/workflows/replay.yml/badge.svg)](https://github.com/aamish-ahmad/multi-agent-evidence-replay/actions/workflows/replay.yml)
 
-An offline study of what worker completion records can establish about an interrupted multi-agent workflow. In the paired audit, changing just the payload digest left all three metadata rules' decisions unchanged in **19 of 19** eligible worker records. An authenticated reference to the original record is what makes that change detectable in the receipt simulation.
+**What can you verify from an agent’s “done” record?** This offline Python study replays completion records from one interrupted multi-agent workflow. It checks how three rules respond when the evaluator changes a record and what an authenticated reference adds.
+
+[Run locally](#reproduce) · [Paired audit results](reference/audit.json) · [Input data](data/claude_agents.json) · [GitHub Actions](https://github.com/aamish-ahmad/multi-agent-evidence-replay/actions/workflows/replay.yml)
+
+| What we checked | Observed result |
+| --- | --- |
+| Coverage | 32 worker records in the released projection. The audit evaluates 19 eligible Fetch records across eight conditions, for 152 cases. |
+| Digest substitution | All three metadata rules made exactly the same decisions in **19 of 19** substitutions. |
+| Simulated host receipt | The verifier accepted 19 unchanged records and rejected 133 changed records against receipts computed from their originals. |
+
+For example, a worker record can still have the expected worker ID, a valid event order, and five reported items after its digest changes. Those fields pass the lineage rule. Comparing with a receipt for the original record exposes the mismatch. The experiment measures record integrity in a controlled replay. Checking whether the worker’s claims are accurate requires separate evidence.
 
 ## Reproduce
 
@@ -48,3 +58,16 @@ The counts describe this one projection under these interventions. Multiple case
 The HMAC simulation gives the verifier an extra input: a receipt computed over the original record. It accepted all 19 unchanged controls and rejected all 133 modified cases against the original receipts. A second control authenticated 19 deliberately empty records with their own receipts. The lineage rule still rejected all 19. Together, these checks distinguish a record matching what the signer saw from the record satisfying even basic usability checks.
 
 The simulation uses a public test key. Any real assurance would depend on a trusted signer, protected keys, and binding the receipt to the correct workflow and observation. The archived workflow had no such receipt evidence. Evaluating accuracy of the worker's underlying claims requires separate evidence.
+
+## Inspect the implementation
+
+| File | What to inspect |
+| --- | --- |
+| [src/evidence_replay.py](src/evidence_replay.py) | Journal projection, the three metadata rules, and the original sampled replay |
+| [src/audit.py](src/audit.py) | Paired interventions, reason codes, and the simulated receipt controls |
+| [tests/](tests/) | Regression checks for the audit, input handling, and evidence boundaries |
+| [reference/](reference/) | Expected outputs for the original replay and paired audit |
+
+## Cite
+
+Aamish Ahmad (2026). *Multi-Agent Evidence Replay*. GitHub research artifact. Include the [commit SHA](https://github.com/aamish-ahmad/multi-agent-evidence-replay/commits/main/) you ran so readers can reproduce the same version.
